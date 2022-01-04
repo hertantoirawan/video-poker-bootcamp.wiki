@@ -1,4 +1,4 @@
-Welcome to the video-poker-bootcamp wiki!
+Welcome to the Pokermon video poker wiki!
 
 Pokermon is a video poker game with Pokemon theme, done in 8-bit gaming style.\
 This app is created for [Rocket Academy Coding Bootcamp Project 1](https://bootcamp.rocketacademy.co/projects/project-1-video-poker).
