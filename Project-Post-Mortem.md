@@ -35,7 +35,8 @@ I was able to accomplish most of the features that I want to develop.
 * I had to learn several new things outside of the project scope, such as css sprites, cypress, and flask.
 
 ### What would you do differently next time?
-Probably better organization of the files in the beginning.
+* Better organization of the files in the beginning
+* Would like to use more modern javascript features, such as promise, async/await
 
 # Process Review
 "Process" refers to app development steps and strategy.
