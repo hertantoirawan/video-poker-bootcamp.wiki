@@ -19,7 +19,7 @@
 * Add features
   * Fun stuff like secret codes
   * Starting page
-  * Game over dialog and redirect
+  * "Game Over" dialog and redirect
   * Option menu
   * Hints
 * Work on fixing bugs
