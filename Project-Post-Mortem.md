@@ -1,5 +1,4 @@
-# Project Post-Mortem
-### App development strategy
+# App development strategy
 * Reuse code from previous projects for initial cards and buttons components
 * Get the game logic working first and then test
 * Get game completely working with minimal UI
