@@ -1,9 +1,9 @@
 # App development strategy
-## Base
+### Base
 * Reuse code from previous projects for initial cards and buttons components
 * Get the game logic working first and then test
 * Get game completely working with minimal UI
-## Polish
+### Polish
 * Focus on making the UI look nicer
   * Decide on a theme and get supporting third party library / assets
   * Work on wireframe design in only html
@@ -15,7 +15,7 @@
   * Add music and message delays
   * Replace cards with matching theme
   * Replace back of cards
-## Extra
+### Extra
 * Add features
   * Fun stuff like secret codes
   * Starting page
