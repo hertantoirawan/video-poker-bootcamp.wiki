@@ -37,6 +37,7 @@ I was able to accomplish most of the features that I want to develop.
 ### What would you do differently next time?
 * Better organization of the files in the beginning
 * Would like to use more modern javascript features, such as promise, async/await
+* Probably use a proper js framework instead of vanilla js
 
 # Process Review
 "Process" refers to app development steps and strategy.
